@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    background-color: #f3f3f3;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.scale {
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+}
+
+.level {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    color: white;
+    font-size: 13px;
+}
+
+.acid-1 { background-color: #ff0066; }
+.acid-2 { background-color: #ff1a75; }
+.acid-3 { background-color: #ff3385; }
+.acid-4 { background-color: #ff4d94; }
+.acid-5 { background-color: #ff66a3; }
+.acid-6 { background-color: #ff80b3; }
+
+.neutral { background-color: #35b56a; }
+
+.base-1 { background-color: #66ccff; }
+.base-2 { background-color: #4db8ff; }
+.base-3 { background-color: #33aaff; }
+.base-4 { background-color: #1a9cff; }
+.base-5 { background-color: #008cff; }
+.base-6 { background-color: #007acc; }
+.base-7 { background-color: #006bb3; }
